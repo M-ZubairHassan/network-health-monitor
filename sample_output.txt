@@ -1,0 +1,18 @@
+Network Health Monitor
+System Information
+Hostname: ubuntu-laptop
+Local IP: 192.168.1.20
+Internet Connectivity
+google.com: Online
+cloudflare.com: Online
+github.com: Online
+Ping Test
+google.com: 24.5 ms average
+cloudflare.com: 18.2 ms average
+github.com: 31.4 ms average
+Common Port Scan
+Port 22: Closed
+Port 53: Closed
+Port 80: Closed
+Port 443: Closed
+Port 8080: Closed
